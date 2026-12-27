@@ -1,0 +1,35 @@
+Tutorial on how to root + modding
+
+Download the attached Tiramisu.apk
+
+Install it on your headset.
+
+Step 1:
+
+Method one:
+In browser after download, click downloads -> tiramisu.apk -> open in files -> open it by double clicking in files -> install
+
+Method two:
+Download it, open the files app -> click downloads -> find tiramisu.apk -> install it.
+
+Step 2:
+
+Opening the app -> Open the navigator -> Go to unknown files, open tiramisu and read step 3
+
+Step 3:
+
+(I think it requires a developer account)
+
+Follow steps 1 and 2 to get the app lightning launcher and return when done
+
+Open lightning launcher -> go to apps -> find android settings and specificly android settings. -> scroll down to about headset -> click build number 7 times to enable developer mode (this may require a dev account as stated) -> go back to the main settings menu -> Go to general -> Scroll down to developer -> Find Wireless debugging -> toggle it on and click the text that says wireless debugging -> click pair with pairing code -> Return to tiramisu
+
+Step 4
+
+Tiramisu will be asking for a paring code or to connect to your headset, type in the 6 digit paring code and click pair, it may take some time or ask you with a popup that says, do you want to allow computer (random junk here) to connect and click always allow
+
+Tiramisu should now say headset connected, click the shield Icon and click root
+
+Congrats your headset is now rooted!
+
+If you have any trouble, contact: ooga_booga1334 on discord for help, I will later link a discord server to join for help
