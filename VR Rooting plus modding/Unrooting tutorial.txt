@@ -1,0 +1,13 @@
+Unrooting tutorial
+
+THIS TUTORIAL REQUIRES TIRAMISU ROOT TO BE ACTIVE AND ROOTED
+
+Open tiramisu and click on SukiSU Nova
+
+Find the app Derootify and give it superuser access
+
+Open Derootify and click Deroot now
+
+Apps will close
+
+Restart your VR headset and your headset will nolonger be rooted
